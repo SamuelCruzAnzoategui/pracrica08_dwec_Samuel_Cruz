@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#vidaContainer {
+    width: 300px;
+    height: 30px;
+    border: 2px solid black;
+    margin: 20px auto;
+}
+
+#vidaBarra {
+    height: 100%;
+    width: 100%;
+    background: green;
+    transition: width 0.3s, background 0.3s;
+}

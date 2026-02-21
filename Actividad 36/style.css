@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#arena {
+    margin: 20px auto;
+    width: 600px;
+    height: 250px;
+    border: 3px solid black;
+    position: relative;
+}
+
+.sprite {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    position: absolute;
+    text-align: center;
+    padding-top: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+#panel {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#heroe {
+    left:50px;
+    top:100px;
+    background:lightgreen;
+}
+
+#villano {
+    right:50px;
+    top:100px;
+    background:red;
+}
